@@ -19,15 +19,20 @@
    cp .env.example .env
    # Optional: set ANTHROPIC_API_KEY=demo for demo mode
    ```
-3. Setup
+3. Make scripts executable (Linux/macOS):
    ```bash
-   chmod +x setup.sh && ./setup.sh
+   chmod +x setup.sh run.sh
    ```
-4. Run
+4. Setup:
+   ```bash
+   ./setup.sh
+   ```
+   If .env.example is missing, setup creates a demo .env automatically.
+5. Run:
    ```bash
    ./run.sh
    ```
-5. Open http://localhost:5173
+6. Open http://localhost:5173
 
 ## Demo Mode (No API Key Required)
 - Set `ANTHROPIC_API_KEY=demo` in `.env` to enable built-in demo report generation.

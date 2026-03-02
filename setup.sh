@@ -18,14 +18,26 @@ if ! command -v node >/dev/null 2>&1; then
 fi
 
 if [ ! -f ".env" ]; then
-  cp .env.example .env
-  echo ".env created from example"
+  if [ -f ".env.example" ]; then
+    cp .env.example .env
+    echo ".env created from example"
+  else
+    cat > .env <<'EOF'
+ANTHROPIC_API_KEY=demo
+OPENAI_API_KEY=
+SECRET_KEY=change_this_secret
+DATABASE_URL=sqlite:///./bugscribe.db
+AI_PROVIDER=anthropic
+PORT=8000
+EOF
+    echo ".env created with demo defaults"
+  fi
 fi
 
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 (cd frontend && npm install)
 
-python - <<'PY'
+python3 - <<'PY'
 from backend.database import Base, engine
 Base.metadata.create_all(bind=engine)
 print("Database initialized.")
