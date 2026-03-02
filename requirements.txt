@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+anthropic
+openai
+reportlab
+weasyprint
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+aiofiles
+httpx
+jinja2

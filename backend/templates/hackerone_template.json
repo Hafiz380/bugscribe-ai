@@ -1,0 +1,15 @@
+{
+  "platform": "hackerone",
+  "sections": [
+    "Title",
+    "Severity",
+    "CVSS Score",
+    "Summary",
+    "Steps to Reproduce",
+    "Proof of Concept",
+    "Impact",
+    "Affected Component",
+    "Remediation",
+    "References"
+  ]
+}

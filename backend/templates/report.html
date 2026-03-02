@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BugScribe AI Report</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+        margin: 0;
+        padding: 32px;
+      }
+      h1 {
+        color: #f8fafc;
+      }
+      h2 {
+        color: #60a5fa;
+        margin-top: 24px;
+      }
+      .section {
+        margin-top: 16px;
+        padding: 16px;
+        background: #111827;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>BugScribe AI Report</h1>
+    <div class="section">
+      <h2>{{ title }}</h2>
+      <p><strong>Severity:</strong> {{ severity }}</p>
+      <p><strong>CVSS:</strong> {{ cvss }}</p>
+    </div>
+    <div class="section">
+      <h2>Summary</h2>
+      <p>{{ summary }}</p>
+    </div>
+    <div class="section">
+      <h2>Steps to Reproduce</h2>
+      <pre>{{ steps }}</pre>
+    </div>
+    <div class="section">
+      <h2>Proof of Concept</h2>
+      <pre>{{ poc }}</pre>
+    </div>
+    <div class="section">
+      <h2>Impact</h2>
+      <p>{{ impact }}</p>
+    </div>
+    <div class="section">
+      <h2>Affected Component</h2>
+      <p>{{ component }}</p>
+    </div>
+    <div class="section">
+      <h2>Remediation</h2>
+      <p>{{ remediation }}</p>
+    </div>
+    <div class="section">
+      <h2>References</h2>
+      <pre>{{ references }}</pre>
+    </div>
+  </body>
+</html>
